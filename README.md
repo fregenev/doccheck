@@ -39,6 +39,10 @@ doccheck ./docs
 # Speed up scanning by specifying more parallel worker threads
 doccheck . --workers 20
 ```
+Test file example
+test.md and TROUBLESHOOT.md
+
+Run python doccheck.py in your terminal.
 
 ### Output Example
 
