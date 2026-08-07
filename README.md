@@ -8,7 +8,7 @@ A blazing fast, multi-threaded command-line utility to hunt down and expose dead
 ## Features
 
 -  **Multi-Threaded**: Pings dozens of links concurrently rather than one-by-one.
-- 🛠 **Smart Pings**: Uses rapid `HEAD` server requests first to save bandwidth, falling back gracefully to `GET` requests only when required.
+-  **Smart Pings**: Uses rapid `HEAD` server requests first to save bandwidth, falling back gracefully to `GET` requests only when required.
 -  **User-Agent Spoofing**: Mimics regular browser sessions to avoid false positives caused by anti-bot firewalls.
 -  **CI/CD Ready**: Returns explicit terminal failure status codes (`exit 1`), making it perfect for integration into automated GitHub Workflow workflows.
 
