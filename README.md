@@ -18,7 +18,7 @@ To test and run this tool locally from any directory on your computer, clone you
 
 ```bash
 # Clone the repository
-git clone https://github.com
+git clone https://github.com/fregenev/doccheck.git
 cd doccheck
 
 # Install the project globally onto your machine
